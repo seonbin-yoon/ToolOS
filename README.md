@@ -17,7 +17,7 @@ If you haven't configured the build environment yet, clone and run the automated
 ```bash
 git clone https://github.com/seonbin-yoon/auto-setup-tde
 ```
-Refer to its `README.md` to run `installer.bin` (located in `bin/installer.dist`) and configure the complete environment required to build all components of ToolOS.
+**Please Refer to its `README.md`** to run `setup` (located in `bin/setup.dist`) and configure the complete environment required to build all components of ToolOS.
 
 ### 2. Clone the Repository
 ```bash
@@ -48,11 +48,11 @@ Run the build script with the `b` (bootloader) and `kb` (kernel build) arguments
 This builds the bootloader and kernel sequentially. The built binaries are automatically placed into the hda-contents directory under your configured QEMU_WORKSPACE (defined in global.cfg), structuring the actual disk layout for QEMU.
 
 ### 6. Run with QEMU (Debug Mode)
-Once `ToolOS.img` is generated, launch the emulator:
+Once the previous commands complete successfully, launch QEMU:
 ```bash
 ./scripts/build.sh q
 ```
-* QEMU starts in debug mode (`-s -S`). The CPU will halt on boot and wait for a GDB client to connect on `localhost:1234`.
+* QEMU starts in debug mode (option:`-s -S`). The CPU will halt on boot and wait for a GDB client to connect on `localhost:1234`.
 
 ## License
 
